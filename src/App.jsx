@@ -327,24 +327,24 @@ function App() {
         <style>{customStyles}</style>
 
         {/* Mobile Flag Ribbon */}
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 3, zIndex: '100', background: 'linear-gradient(90deg, #009B3A 0%, #009B3A 33%, #FCDD09 33%, #FCDD09 66%, #DD2E27 66%, #DD2E27 100%)' }} />
+        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 3, zIndex: 100, background: 'linear-gradient(90deg, #009B3A 0%, #009B3A 33%, #FCDD09 33%, #FCDD09 66%, #DD2E27 66%, #DD2E27 100%)' }} />
 
         {/* Mobile Header */}
         <div style={{
-          position: 'relative', zIndex: '10', padding: '10px 14px 8px',
+          position: 'relative', zIndex: 10, padding: '10px 14px 8px',
           background: 'linear-gradient(180deg, rgba(6,13,26,0.95), rgba(6,13,26,0.8))',
           borderBottom: '1px solid rgba(29,140,248,0.1)',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ fontSize: '16' }}>🛡</span>
+            <span style={{ fontSize: 16 }}>🛡</span>
             <div>
-              <div style={{ fontFamily: 'var(--font-display)', fontSize: '13', fontWeight: 800, color: '#e0e8f0', letterSpacing: '0.04em' }}>AATA TRACKER</div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '8', color: '#4a6a8a' }}>{isSuperAdmin ? 'SUPER ADMIN' : isRouteAdmin ? 'ROUTE ADMIN' : isShufer ? 'SHUFER' : isRedat ? 'REDATE' : isPassenger ? 'PASSENGER' : 'USER'} • {time}</div>
+              <div style={{ fontFamily: 'var(--font-display)', fontSize: 13, fontWeight: 800, color: '#e0e8f0', letterSpacing: '0.04em' }}>AATA TRACKER</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 8, color: '#4a6a8a' }}>{isSuperAdmin ? 'SUPER ADMIN' : isRouteAdmin ? 'ROUTE ADMIN' : isShufer ? 'SHUFER' : isRedat ? 'REDATE' : isPassenger ? 'PASSENGER' : 'USER'} • {time}</div>
             </div>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <div style={{ width: '8', height: 8, borderRadius: '50%', background: systemActive ? '#00e676' : '#f5222d', boxShadow: `0 0 8px ${systemActive ? '#00e67666' : '#f5222d66'}`, animation: systemActive ? 'conn-pulse 1.5s infinite' : 'none' }} />
+            <div style={{ width: 8, height: 8, borderRadius: '50%', background: systemActive ? '#00e676' : '#f5222d', boxShadow: `0 0 8px ${systemActive ? '#00e67666' : '#f5222d66'}`, animation: systemActive ? 'conn-pulse 1.5s infinite' : 'none' }} />
           </div>
         </div>
 
@@ -372,7 +372,7 @@ function App() {
         <MobileBottomNav activeView={mobileView} setActiveView={setMobileView} criticalCount={criticalBuses.length} />
 
         {/* Mobile Toasts */}
-        <div style={{ position: 'fixed', top: 50, left: 8, right: 8, zIndex: '9999', display: 'flex', flexDirection: 'column', maxWidth: 'calc(100vw - 16px)' }}>
+        <div style={{ position: 'fixed', top: 50, left: 8, right: 8, zIndex: 9999, display: 'flex', flexDirection: 'column', maxWidth: 'calc(100vw - 16px)' }}>
           {toasts.map(t => <Toast key={t.id} toast={t} onDismiss={(id) => setToasts(p => p.filter(x => x.id !== id))} />)}
         </div>
 
@@ -395,15 +395,15 @@ function App() {
       <style>{customStyles}</style>
 
       {/* Ethiopian Flag Ribbon */}
-      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 5, zIndex: '100', background: 'linear-gradient(90deg, #009B3A 0%, #009B3A 33%, #FCDD09 33%, #FCDD09 66%, #DD2E27 66%, #DD2E27 100%)', boxShadow: '0 2px 25px rgba(252,221,9,0.3)' }} />
+      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 5, zIndex: 100, background: 'linear-gradient(90deg, #009B3A 0%, #009B3A 33%, #FCDD09 33%, #FCDD09 66%, #DD2E27 66%, #DD2E27 100%)', boxShadow: '0 2px 25px rgba(252,221,9,0.3)' }} />
 
       {/* Header */}
-      <div style={{ position: 'relative', zIndex: '10', padding: '10px 14px 8px', background: 'linear-gradient(180deg, rgba(6,13,26,0.95), rgba(6,13,26,0.8))', borderBottom: '1px solid rgba(29,140,248,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+      <div style={{ position: 'relative', zIndex: 10, padding: '10px 14px 8px', background: 'linear-gradient(180deg, rgba(6,13,26,0.95), rgba(6,13,26,0.8))', borderBottom: '1px solid rgba(29,140,248,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          <span style={{ fontSize: '16' }}>🛡</span>
+          <span style={{ fontSize: 16 }}>🛡</span>
           <div>
-            <div style={{ fontFamily: 'var(--font-display)', fontSize: '13', fontWeight: 800, color: '#e0e8f0', letterSpacing: '0.04em' }}>AATA TRACKER</div>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '8', color: '#4a6a8a' }}>{isSuperAdmin ? 'SUPER ADMIN' : isRouteAdmin ? 'ROUTE ADMIN' : isShufer ? 'SHUFER' : isRedat ? 'REDATE' : isPassenger ? 'PASSENGER' : 'USER'} • {time}</div>
+            <div style={{ fontFamily: 'var(--font-display)', fontSize: 13, fontWeight: 800, color: '#e0e8f0', letterSpacing: '0.04em' }}>AATA TRACKER</div>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 8, color: '#4a6a8a' }}>{isSuperAdmin ? 'SUPER ADMIN' : isRouteAdmin ? 'ROUTE ADMIN' : isShufer ? 'SHUFER' : isRedat ? 'REDATE' : isPassenger ? 'PASSENGER' : 'USER'} • {time}</div>
           </div>
         </div>
       </div>
@@ -472,7 +472,7 @@ function App() {
       </div>
 
       {/* Toasts */}
-      <div style={{ position: 'fixed', top: 60, right: 16, zIndex: '9999', display: 'flex', flexDirection: 'column', maxWidth: 360 }}>
+      <div style={{ position: 'fixed', top: 60, right: 16, zIndex: 9999, display: 'flex', flexDirection: 'column', maxWidth: 360 }}>
         {toasts.map(t => <Toast key={t.id} toast={t} onDismiss={(id) => setToasts(p => p.filter(x => x.id !== id))} />)}
       </div>
 
