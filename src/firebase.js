@@ -13,8 +13,22 @@ const firebaseConfig = {
   measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// Safe initialization - never throws
+let db = null;
+let app = null;
 
-// Export database instance for use across the application
-export const db = getDatabase(app);
+try {
+  // Only initialize if we have at least an API key
+  if (firebaseConfig.apiKey && firebaseConfig.projectId) {
+    app = initializeApp(firebaseConfig);
+    db = getDatabase(app);
+  } else {
+    console.warn('Firebase env vars missing - app running without backend');
+  }
+} catch (e) {
+  console.warn('Firebase initialization failed:', e.message);
+}
+
+// Export db (may be null)
+export { db };
+export { app };
