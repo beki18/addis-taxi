@@ -71,13 +71,13 @@ const LoginModal = ({ onLogin }) => {
         <form onSubmit={handleSubmit} style={{ position: 'relative', zIndex: 1 }}>
           {mode === 'register' && (
             <>
-              <div style={{ marginBottom: 12px }}>
-                <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: 6, fontWeight: 600 }}>Full Name</label>
+              <div style={{ marginBottom: '12px' }}>
+                <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Full Name</label>
                 <input className="login-input" type="text" placeholder="Enter full name" 
                   value={form.name} onChange={e => setForm({...form, name: e.target.value})} required />
               </div>
-              <div style={{ marginBottom: 12px }}>
-                <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: 6, fontWeight: 600 }}>Role</label>
+              <div style={{ marginBottom: '12px' }}>
+                <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Role</label>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
                   {roles.map(r => (
                     <div key={r.value} className={`role-card ${role === r.value ? 'selected' : ''}`} 
@@ -94,19 +94,19 @@ const LoginModal = ({ onLogin }) => {
               </div>
             </>
           )}
-          <div style={{ marginBottom: 12px }}>
-            <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: 6, fontWeight: 600 }}>Phone Number</label>
+          <div style={{ marginBottom: '12px' }}>
+            <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Phone Number</label>
             <input className="login-input" type="tel" placeholder="+251 9xx xxx xxx" 
               value={form.phone} onChange={e => setForm({...form, phone: e.target.value})} required />
           </div>
-          <div style={{ marginBottom: 20 }}>
-            <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: 6, fontWeight: 600 }}>Password</label>
+          <div style={{ marginBottom: '20' }}>
+            <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Password</label>
             <input className="login-input" type="password" placeholder="••••••••" 
               value={form.password} onChange={e => setForm({...form, password: e.target.value})} required />
           </div>
           {mode === 'register' && (
-            <div style={{ marginBottom: 20 }}>
-              <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: 6, fontWeight: 600 }}>Confirm Password</label>
+            <div style={{ marginBottom: '20' }}>
+              <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Confirm Password</label>
               <input className="login-input" type="password" placeholder="••••••••" 
                 value={form.confirmPassword} onChange={e => setForm({...form, confirmPassword: e.target.value})} required />
             </>

@@ -67,7 +67,7 @@ const DriverPanel = ({ user, deployedTrackers, trackerGPS, groups, setTargetBus,
 
       {/* Emergency Protocol */}
       <div style={{ marginTop: '24px', padding: '12px', background: 'rgba(239,68,68,0.1)', borderRadius: '8px', border: '1px solid #f87171' }}>
-        <h3 style={{ color: '#ef4444', marginBottom: '8px' }}'>⚠ Emergency</h3>
+        <h3 style={{ color: '#ef4444', marginBottom: '8px' }}>⚠ Emergency</h3>
         <p style={{ margin: '4px 0' }}>Press and hold for 3 seconds to trigger emergency alert</p>
         <button
           onClick={() => setCommandTracker(user?.trackerId)}
