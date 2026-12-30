@@ -109,7 +109,7 @@ const LoginModal = ({ onLogin }) => {
               <label style={{ display: 'block', color: '#e0e8f0', fontSize: 12, marginBottom: '6', fontWeight: 600 }}>Confirm Password</label>
               <input className="login-input" type="password" placeholder="••••••••" 
                 value={form.confirmPassword} onChange={e => setForm({...form, confirmPassword: e.target.value})} required />
-            </>
+            </div>
           )}
           <button type="submit" className="login-btn" style={{ width: '100%' }}>
             {mode === 'register' ? 'Register Account' : 'Sign In'}
