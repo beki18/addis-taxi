@@ -1,6 +1,6 @@
 import React from 'react';
-import { useToast } from '@/components/Toast';
-import { ROLE_NAMES, ROLE_COLORS } from '@/constants/roles';
+import { useToast } from '../Toast';
+import { ROLE_NAMES, ROLE_COLORS } from '../../constants/roles';
 
 const RouteAdminDashboard = ({ user, groups, deployedTrackers, trackerGPS, routeAdmins, setActiveView, setTargetBus, setDeleteTarget, setCallTarget, setCommandTarget }) => {
   const { addToast } = useToast();

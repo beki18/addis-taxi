@@ -1,6 +1,6 @@
 import React from 'react';
-import { useToast } from '@/components/Toast';
-import { ROLE_NAMES, ROLE_COLORS } from '@/constants/roles';
+import { useToast } from '../Toast';
+import { ROLE_NAMES, ROLE_COLORS } from '../../constants/roles';
 
 const DriverPanel = ({ user, deployedTrackers, trackerGPS, groups, setTargetBus, setDeleteTarget, setCallTarget, setCommandTracker }) => {
   const { addToast } = useToast();
